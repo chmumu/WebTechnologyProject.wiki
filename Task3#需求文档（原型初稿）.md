@@ -1,1 +1,1 @@
-<iframe src="https://modao.cc/app/90Fqo5O5VCyihfM3JhsqNIcaRJqltGD/embed" width="1522" height="1104" allowTransparency="true" frameborder="0"></iframe>
+https://modao.cc/app/90Fqo5O5VCyihfM3JhsqNIcaRJqltGD
